@@ -1,0 +1,44 @@
+[
+  {
+    "id": "event-demo-port-delay",
+    "type": "event",
+    "name": "Port congestion advisory",
+    "lat": 31.245,
+    "lon": 32.301,
+    "timestamp": 0,
+    "source": "seed-events",
+    "metadata": {
+      "severity": "medium",
+      "category": "logistics",
+      "summary": "Public reporting indicates slower container turnaround near Suez approaches."
+    }
+  },
+  {
+    "id": "event-demo-launch-window",
+    "type": "event",
+    "name": "Launch window activity",
+    "lat": 28.6084,
+    "lon": -80.6043,
+    "timestamp": 0,
+    "source": "seed-events",
+    "metadata": {
+      "severity": "low",
+      "category": "space",
+      "summary": "Demo marker for scheduled aerospace activity."
+    }
+  },
+  {
+    "id": "event-demo-weather",
+    "type": "event",
+    "name": "Weather disruption cluster",
+    "lat": 35.6895,
+    "lon": 139.6917,
+    "timestamp": 0,
+    "source": "seed-events",
+    "metadata": {
+      "severity": "medium",
+      "category": "weather",
+      "summary": "Public weather impacts may affect transport timelines."
+    }
+  }
+]

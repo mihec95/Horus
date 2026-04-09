@@ -1,0 +1,47 @@
+[
+  {
+    "id": "ship-demo-atlantic-spear",
+    "type": "ship",
+    "name": "Atlantic Spear",
+    "lat": 36.129,
+    "lon": -5.352,
+    "speed": 34,
+    "heading": 87,
+    "timestamp": 0,
+    "source": "mock-ais",
+    "metadata": {
+      "mmsi": "245102000",
+      "destination": "Mediterranean"
+    }
+  },
+  {
+    "id": "ship-demo-straitwatch",
+    "type": "ship",
+    "name": "Straitwatch",
+    "lat": 1.242,
+    "lon": 103.872,
+    "speed": 26,
+    "heading": 112,
+    "timestamp": 0,
+    "source": "mock-ais",
+    "metadata": {
+      "mmsi": "563912340",
+      "destination": "Singapore"
+    }
+  },
+  {
+    "id": "ship-demo-borealis-route",
+    "type": "ship",
+    "name": "Borealis Route",
+    "lat": 59.918,
+    "lon": 5.012,
+    "speed": 22,
+    "heading": 203,
+    "timestamp": 0,
+    "source": "mock-ais",
+    "metadata": {
+      "mmsi": "257004120",
+      "destination": "North Sea"
+    }
+  }
+]

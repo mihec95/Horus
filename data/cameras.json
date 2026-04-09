@@ -1,0 +1,44 @@
+[
+  {
+    "id": "camera-demo-times-square",
+    "type": "camera",
+    "name": "Times Square Traffic Cam",
+    "lat": 40.758,
+    "lon": -73.9855,
+    "timestamp": 0,
+    "source": "demo-cameras",
+    "metadata": {
+      "city": "New York",
+      "orientation": "SE",
+      "status": "online"
+    }
+  },
+  {
+    "id": "camera-demo-singapore-port",
+    "type": "camera",
+    "name": "Port Approach Camera",
+    "lat": 1.264,
+    "lon": 103.82,
+    "timestamp": 0,
+    "source": "demo-cameras",
+    "metadata": {
+      "city": "Singapore",
+      "orientation": "E",
+      "status": "online"
+    }
+  },
+  {
+    "id": "camera-demo-heathrow",
+    "type": "camera",
+    "name": "Heathrow Perimeter Cam",
+    "lat": 51.4706,
+    "lon": -0.4619,
+    "timestamp": 0,
+    "source": "demo-cameras",
+    "metadata": {
+      "city": "London",
+      "orientation": "N",
+      "status": "maintenance"
+    }
+  }
+]
